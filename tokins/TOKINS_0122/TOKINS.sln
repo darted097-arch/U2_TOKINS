@@ -1,0 +1,24 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TOKINS", "TOKINS\TOKINS.vcproj", "{829127F7-7DF1-479E-8881-0999ADD54D55}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Setup", "Setup\Setup.vdproj", "{71B77FCF-3869-4A6A-9E4B-CB81EC2B6769}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{829127F7-7DF1-479E-8881-0999ADD54D55}.Debug|Win32.ActiveCfg = Debug|Win32
+		{829127F7-7DF1-479E-8881-0999ADD54D55}.Debug|Win32.Build.0 = Debug|Win32
+		{829127F7-7DF1-479E-8881-0999ADD54D55}.Release|Win32.ActiveCfg = Release|Win32
+		{829127F7-7DF1-479E-8881-0999ADD54D55}.Release|Win32.Build.0 = Release|Win32
+		{71B77FCF-3869-4A6A-9E4B-CB81EC2B6769}.Debug|Win32.ActiveCfg = Debug
+		{71B77FCF-3869-4A6A-9E4B-CB81EC2B6769}.Release|Win32.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
